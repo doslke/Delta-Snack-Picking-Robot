@@ -4,6 +4,8 @@ An automated snack-picking and weighing system built around a three-axis Delta r
 
 The system was built and tested as a physical prototype.
 
+> **Low-cost build: following the [bill of materials](BOM/), the whole robot costs less than ¥180 (about US$27).**
+
 ## Contents
 
 - [Features](#features)
